@@ -40,6 +40,7 @@ async function hashToken(token: string) {
         .join("");
 }
 
+
 async function verifyTurnstile(token: string) {
     const secret = Deno.env.get("TURNSTILE_SECRET_KEY");
 
@@ -63,11 +64,17 @@ async function verifyTurnstile(token: string) {
 
     const result = await response.json();
 
+    const allowedHostnames = [
+        "taskforgeworkspace.vercel.app",
+        "localhost",
+    ];
+
     return (
         result.success === true &&
-        result.hostname === "example.com"
+        allowedHostnames.includes(result.hostname)
     );
 }
+
 
 export default {
     fetch: withSupabase(

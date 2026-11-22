@@ -373,12 +373,24 @@ const handleGuest = async () => {
                             </div>
 
                             <div className="auth-turnstile">
-    <Turnstile
-        siteKey={import.meta.env.VITE_TURNSTILE_SITE_KEY}
-        onSuccess={(token) => setTurnstileToken(token)}
-        onExpire={() => setTurnstileToken("")}
-        onError={() => setTurnstileToken("")}
-    />
+  <Turnstile
+    siteKey={import.meta.env.VITE_TURNSTILE_SITE_KEY}
+    onSuccess={(token) => {
+        console.log("Turnstile success");
+        setTurnstileToken(token);
+    }}
+    onExpire={() => {
+        console.log("Turnstile expired");
+        setTurnstileToken("");
+    }}
+    onError={(error) => {
+        console.error("Turnstile error:", error);
+        setTurnstileToken("");
+    }}
+    onWidgetLoad={() => {
+        console.log("Turnstile widget loaded");
+    }}
+/>
 </div>
 
                             <button

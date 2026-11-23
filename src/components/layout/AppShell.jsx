@@ -15,7 +15,8 @@ import {
     UserRound,
     Zap,
     Menu,
-     X
+     X,
+     Info
 } from "lucide-react";
 
 import { useAuth } from "../../context/AuthContext";
@@ -25,6 +26,7 @@ import Tasks from "../../pages/Tasks";
 import Planner from "../../pages/Planner";
 import Insights from "../../pages/Insights";
 import Account from "../../pages/Account";
+import About from "../../pages/About";
 
 const navigation = [
     { label: "Dashboard", icon: LayoutDashboard },
@@ -39,6 +41,7 @@ const pageToUrl = {
     "Planner": "/?page=planner",
     "Insights": "/?page=insights",
     "Account": "/?page=account",
+    "About TaskForge": "/?page=about",
 };
 
 function getPageFromUrl() {
@@ -49,6 +52,7 @@ function getPageFromUrl() {
         planner: "Planner",
         insights: "Insights",
         account: "Account",
+        about: "About TaskForge",
     };
 
     return urlToPage[page] || "Dashboard";
@@ -187,6 +191,17 @@ onClick={() => navigateToPage("Account")}
                     </button>
 
                     <button
+    className={`sidebar-link ${
+        activePage === "About TaskForge" ? "active" : ""
+    }`}
+    onClick={() => navigateToPage("About TaskForge")}
+    title={collapsed ? "About TaskForge" : ""}
+>
+    <Info size={19} />
+    {(!collapsed || mobileOpen) && <span>About TaskForge</span>}
+</button>
+
+                    <button
     className="sidebar-link sidebar-signout"
     onClick={signOut}
     title="Sign out"
@@ -278,9 +293,11 @@ onClick={() => navigateToPage("Account")}
             <div>
                 <span className="page-eyebrow">YOUR PRODUCTIVITY SPACE</span>
                 <h1>{activePage}</h1>
-                <p>
-                    Manage your {activePage.toLowerCase()} and stay on track.
-                </p>
+              <p>
+    {activePage === "About TaskForge"
+        ? "Discover the purpose and features behind your productivity workspace."
+        : `Manage your ${activePage.toLowerCase()} and stay on track.`}
+</p>
             </div>
         </div>
     )}
@@ -295,6 +312,8 @@ onClick={() => navigateToPage("Account")}
     <Insights /> 
 ) : activePage === "Account" ? (
     <Account />
+) : activePage === "About TaskForge" ? (
+    <About />
 ) : (
     <section className="page-placeholder">
         <div className="placeholder-icon">

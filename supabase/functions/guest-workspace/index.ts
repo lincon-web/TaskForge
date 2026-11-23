@@ -5,6 +5,7 @@ import { withSupabase } from "@supabase/server";
 const allowedOrigins = [
     "http://localhost:5173",
     "http://192.168.100.22:5173",
+    "https://taskforgeworkspace.vercel.app",
 ];
 
 const corsHeaders = {
@@ -64,15 +65,21 @@ async function verifyTurnstile(token: string) {
 
     const result = await response.json();
 
-    const allowedHostnames = [
-        "taskforgeworkspace.vercel.app",
-        "localhost",
-    ];
+console.log("Turnstile verification result:", {
+    success: result.success,
+    hostname: result.hostname,
+    errorCodes: result["error-codes"],
+});
 
-    return (
-        result.success === true &&
-        allowedHostnames.includes(result.hostname)
-    );
+const allowedHostnames = [
+    "taskforgeworkspace.vercel.app",
+    "localhost",
+];
+
+return (
+    result.success === true &&
+    allowedHostnames.includes(result.hostname)
+);
 }
 
 

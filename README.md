@@ -1,100 +1,129 @@
-# TaskForge 2.0 🚀
 
-### Forged for Progress.
 
-**TaskForge** is a productivity dashboard designed to help users organize their responsibilities, manage deadlines, build consistent habits, and track their progress.
+<h1 align="center">TaskForge</h1>
 
-🔗 **Live Application:** https://lincon-web.github.io/TaskForge/
+<p align="center">
+  <strong>Your Productivity Space</strong>
+</p>
+
+<p align="center">
+  A productivity and task management application designed to help users organize daily priorities, plan tasks, and maintain focus.
+</p>
+
+<p align="center">
+  <a href="https://taskforgeworkspace.vercel.app/">Live Application</a>
+</p>
 
 ---
 
-## 📌 About the Project
+## Overview
 
-TaskForge was built to make personal productivity more organized and manageable. It provides a central space for educational, professional, and personal tasks, helping users focus on what needs to be done next.
+TaskForge is a productivity application built to address a familiar challenge: having tasks and priorities to complete throughout the day but struggling to organize and keep track of them.
 
-The philosophy behind TaskForge is simple:
+The application provides a structured workspace for managing tasks, planning activities, and reviewing productivity.
 
-> **Big moves are built from small wins. Show up, complete the next task, and keep moving. What feels small today can become the foundation of something extraordinary tomorrow.**
+Built with React and Supabase, TaskForge brings task management and planning functionality together in an intuitive interface.
 
-## ✨ Features
+## Features
 
-* **Task Management:** Create, edit, complete, and delete tasks.
-* **Task Organization:** Categorize tasks into Education, Work, and Personal.
-* **Priority Management:** Organize tasks according to their importance.
-* **Search and Filtering:** Find tasks and filter them to focus on specific work.
-* **Deadline Tracking:** Set due dates and times for tasks.
-* **Reminders:** Receive deadline notifications while the application is running and notifications are available.
-* **Productivity Insights:** Track task completion and review productivity statistics.
-* **Authentication:** Sign in and register using the supported authentication system.
-* **Cloud Synchronization:** Store and synchronize tasks through Supabase.
-* **Guest Mode:** Use local task storage without signing in.
-* **Responsive Design:** Adapt the interface to different screen sizes.
-* **Sharing:** Share TaskForge through social platforms or copy its link.
-* **Progress-Focused Design:** A dedicated splash screen, motivational messaging, and an About section.
+- **Task Management:** Create, organize, and manage everyday tasks.
+- **Dashboard:** Access a central overview of your productivity workspace.
+- **Task Planning:** Use the planner to organize and structure activities.
+- **Insights:** Review productivity information through a dedicated insights section.
+- **Task Organization:** Manage tasks within a structured workspace.
+- **Account Management:** Access account-related functionality.
+- **Guest Workspace:** Provides a guest workspace experience.
+- **Reminders and Notifications:** Includes reminder processing and notification functionality.
+- **Progressive Web App:** Includes PWA configuration and service worker functionality.
 
-## 🛠️ Technologies Used
+## Technology Stack
 
-* HTML5
-* CSS3
-* JavaScript
-* Supabase Authentication and Database
-* Browser Local Storage
-* Service Workers
-* Progressive Web App (PWA) configuration
-* Git and GitHub
-* GitHub Pages
+**Frontend**
+- React
+- JavaScript
+- Vite
+- HTML5
+- CSS3
 
-## 🌐 Live Demo
+**Backend & Services**
+- Supabase
+- Supabase Edge Functions
 
-Experience TaskForge here:
+**Development Tools**
+- Git
+- GitHub
+- npm
 
-**https://lincon-web.github.io/TaskForge/**
+## Application Structure
 
-## 💻 Running the Project Locally
+The application is organized around several main areas:
 
-1. Clone the repository:
+- **Dashboard** — Main productivity overview.
+- **Tasks** — Task management.
+- **Planner** — Task planning and organization.
+- **Insights** — Productivity insights.
+- **Account** — Account-related functionality.
 
-   ```bash
-   git clone https://github.com/lincon-web/TaskForge.git
-   ```
+The application also includes authentication, guest workspace functionality, and supporting notification services.
 
-2. Open the project folder:
+## Getting Started
 
-   ```bash
-   cd TaskForge
-   ```
+### Prerequisites
 
-3. Open `index.html` using a local development server, such as the Live Server extension in Visual Studio Code.
+- Node.js
+- npm
+- A Supabase project configured for the application.
 
-4. To use authentication and cloud synchronization, configure the Supabase project settings using the required public client credentials.
+### Installation
 
-   **Security note:** Never expose Supabase service-role keys, private API keys, or other secrets in frontend code.
+Clone the repository:
 
-## 🎯 Project Goals
+```bash
+git clone <YOUR_REPOSITORY_URL>
+```
 
-TaskForge aims to help users:
+Navigate into the project directory:
 
-* Build consistent productivity habits.
-* Break larger goals into manageable tasks.
-* Keep track of deadlines and priorities.
-* Measure progress and stay accountable.
-* Turn small daily actions into meaningful long-term results.
+```bash
+cd <YOUR_PROJECT_DIRECTORY>
+```
 
-## 🔮 Future Improvements
+Install dependencies:
 
-Potential future improvements include:
+```bash
+npm install
+```
 
-* Enhanced notification handling.
-* Additional productivity analytics.
-* More personalization options.
-* Further improvements to accessibility and mobile usability.
+Configure the required Supabase environment variables using the project's configuration.
 
-## 👨‍💻 Developer
+Start the development server:
 
-**Lincon Web**
+```bash
+npm run dev
+```
 
-Built with a focus on productivity, practical problem-solving, and continuous learning.
+### Production Build
 
-## 📄 License
+To create a production build:
 
-No license has been specified yet. All rights are reserved by default unless a license is added to this repository.
+```bash
+npm run build
+```
+
+## Project Status
+
+TaskForge 2.1 is a completed development milestone, with the application deployed and available online.
+
+Further improvements and iterations may follow.
+
+## Live Application
+
+Explore TaskForge:
+
+https://taskforgeworkspace.vercel.app/
+
+---
+
+<p align="center">
+  <strong>TaskForge — Your Productivity Space.</strong>
+</p>

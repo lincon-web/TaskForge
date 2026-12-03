@@ -79,13 +79,13 @@ The application also includes authentication, guest workspace functionality, and
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone <REPOSITORY_URL>
 ```
 
 Navigate into the project directory:
 
 ```bash
-cd <YOUR_PROJECT_DIRECTORY>
+cd <PROJECT_DIRECTORY>
 ```
 
 Install dependencies:
